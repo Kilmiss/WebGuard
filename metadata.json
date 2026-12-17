@@ -1,0 +1,6 @@
+{
+  "name": "WEBGUARD — AI-Assisted Zero Trust Web Security & Privacy Protection",
+  "description": "Intelligent website security, SSL/TLS verification, dependency SCA/SBOM monitoring, permission control, browser extension protection, and AI threat intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,11 @@
-<div align="center">
+# WEBGUARD
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**An AI-Assisted Zero Trust Web Security and Privacy Protection Framework with Browser Extension-Based Real-Time Threat Detection**
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Included Components
+- `server.ts` & `server/` — Express API server, SSRF guard, URL/DNS/RDAP engine, live TLS inspector, Dependency SCA & CycloneDX SBOM engine, static Download inspector, Gemini AI threat insight, and ZIP project exporter.
+- `src/` — Dark-navy cybersecurity dashboard with all 14 operational sections + Admin Console.
+- `extension/` — Chrome Manifest V3 & Firefox WebExtensions browser extension.
+- `database/migrations/` — PostgreSQL DDL reference migrations.
+- `tests/` — Automated Node security test suite (`npm test`).
+- `docs/` — Architecture, API Docs, Compliance/Privacy, Deployment Guide, B.Tech Project Report, and 15-Slide Presentation.

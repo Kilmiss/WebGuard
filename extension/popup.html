@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WEBGUARD</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <span class="brand">WEBGUARD</span>
+        <button id="scanBtn" class="btn-primary">Scan Page</button>
+      </header>
+      <section class="summary">
+        <div class="host" id="hostLabel">Loading active tab...</div>
+        <div class="score-row">
+          <span class="score" id="scoreVal">--</span>
+          <span class="verdict" id="verdictVal">Checking</span>
+        </div>
+      </section>
+      <section class="grid">
+        <div class="metric"><span>SSL/TLS</span><strong id="tlsVal">--</strong></div>
+        <div class="metric"><span>Trackers</span><strong id="trackerVal">--</strong></div>
+        <div class="metric"><span>Dep Alerts</span><strong id="depVal">--</strong></div>
+        <div class="metric"><span>3rd-Party Hosts</span><strong id="hostCountVal">--</strong></div>
+      </section>
+      <section class="actions">
+        <button id="grantTempBtn" class="btn-secondary">Allow Location 15m</button>
+        <button id="blockSiteBtn" class="btn-danger">Block Domain</button>
+      </section>
+      <p class="note" id="recText">Evaluates transport, trackers, and script signals without claiming 100% safety.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "WEBGUARD — Zero Trust Website Security & Privacy",
+  "version": "1.0.0",
+  "description": "Firefox WebExtensions build for real-time URL verification, tracker visibility, and permission monitoring.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "webguard@btech-security.local",
+      "strict_min_version": "115.0"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "storage",
+    "alarms",
+    "downloads",
+    "notifications",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "scripts": ["background.js"],
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WEBGUARD Security Inspector"
+  }
+}
